@@ -1,0 +1,39 @@
+{
+  "categories": [
+    "Logistics",
+    "Travel",
+    "Cloud/Software",
+    "Utilities",
+    "Office Supplies",
+    "Inventory"
+  ],
+  "max_features": 5000,
+  "ngram_range": [
+    1,
+    3
+  ],
+  "max_iter": 3000,
+  "random_state": 42,
+  "test_size": 0.2,
+  "classifier": {
+    "solver": "lbfgs",
+    "class_weight": "balanced",
+    "C": 2.0
+  },
+  "transformer": {
+    "model_name": "all-MiniLM-L6-v2",
+    "confidence_threshold": 0.65,
+    "unknown_threshold": 0.6
+  },
+  "accuracy": 0.8958,
+  "cv_mean_accuracy": 0.8488,
+  "transformer_available": true,
+  "category_profiles": {
+    "Logistics": "\nlogistic expense\nlogistics expense\nlogistic cost\nlogistics charge\ntransport expense\ntransport cost\n...",
+    "Travel": "\nhotel stay and accommodation\nflight ticket and airfare\nairport transfer service\nlodging reimburseme...",
+    "Inventory": "\nraw material procurement order\nwarehouse stock replenishment\ninventory management service\ncomponent...",
+    "Cloud/Software": "\nAWS monthly hosting bill\nAzure subscription charge\nAPI usage and fees\nSaaS platform subscription\nso...",
+    "Utilities": "\nelectricity bill monthly\nwater supply charges\nnatural gas bill payment\ntelecom service subscription...",
+    "Office Supplies": "\nprinter ink and toner cartridge\nstationery purchase order\noffice furniture purchase\npaper supplies ..."
+  }
+}
